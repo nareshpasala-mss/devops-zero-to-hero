@@ -23,7 +23,10 @@ GitHub stores and shares my Git repository online.
 git switch main
 git pull origin main
 git switch -c feature/git-practice
-git status
+mkdir -p notes
+code notes/day-02-git-workflow.md
 git add notes/day-02-git-workflow.md
+git status
 git commit -m "Add Day 2 Git workflow notes"
 git push -u origin feature/git-practice
+git log --oneline -3
