@@ -1,13 +1,29 @@
-# Git status
+# Day 2 — Git Daily Workflow
 
-`git status` shows the current state of the working tree and staging area.
+## What I learned
 
-Example:
+Git helps me track changes on my computer.
 
-```
-$ git status
-On branch main
-Your branch is up to date with 'origin/main'.
+GitHub stores and shares my Git repository online.
 
-nothing to commit, working tree clean
-```
+## Daily workflow
+
+1. Start from the latest `main` branch.
+2. Create a branch for one task.
+3. Make a focused change.
+4. Check the changes.
+5. Stage the intended files.
+6. Commit with a clear message.
+7. Push the branch to GitHub.
+8. Create a Pull Request for review.
+
+## Commands I practiced
+
+```bash
+git switch main
+git pull origin main
+git switch -c feature/git-practice
+git status
+git add notes/day-02-git-workflow.md
+git commit -m "Add Day 2 Git workflow notes"
+git push -u origin feature/git-practice
